@@ -1,0 +1,15 @@
+.headingStyles{
+	color:white;
+	background-color: rgb(156, 110, 231);
+	border:3px solid rgb(38, 105, 14);
+}
+.success{
+	color:white;
+	background-color:green;
+	border:3px solid black;
+}
+.error{
+	color:white;
+	background-color:red;
+	border:3px solid black;
+}
