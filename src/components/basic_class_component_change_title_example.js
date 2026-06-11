@@ -28,4 +28,5 @@ class BasicClassComponentChangeTitleExample extends Component{
 	}
 	
 }
+
 export default BasicClassComponentChangeTitleExample;

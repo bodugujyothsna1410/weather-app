@@ -25,12 +25,12 @@ import BasicFunctionComponentCounterMethod from './components/Basic_function_com
 import BasicFunctionComponentListRendering from './components/Basic_function_component_list_Rendering';
 import BasicFunctionComponentChangeTitle from './components/Basic_function_component_change_title';
 import BasicFunctionComponentUseRef from './components/basic_function_component_useref';
-import BasicFunctionComponentLoginLogout from './components/Basicfunctioncomponentloginlogout';
+import BasicFunctionComponentLoginLogout from './components/Basic_function_component_loginlogout_method';
 
 import FetchUsers from './components/Fetching data';
 import MainMenu from './components/mainmenu';
 import ProfileCard  from './components/profilecard';
-import WeatherApp from './components/weather';
+import WeatherApp from './components/weather_app';
 import TodoApp from './components/TodoApp';
 import Cart from './components/cart';
 import Countdown from './components/countdown';
@@ -71,7 +71,7 @@ function App() {
 
 	{/*<FetchUsers></FetchUsers>*/}
     {/*<ProfileCard></ProfileCard>*/}
-    {/* <TodoApp></TodoApp>*/}
+    {/*<TodoApp></TodoApp>*/}
 	{/*<MainMenu></MainMenu>*/}
 	{/*<ProfileCard></ProfileCard>*/}
 	<WeatherApp></WeatherApp>
